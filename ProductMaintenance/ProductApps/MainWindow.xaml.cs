@@ -36,6 +36,7 @@ namespace ProductApps
                 totalPaymentTextBlock.Text = Convert.ToString(cProduct.TotalPayment);
                 totalChargeTextBox.Text = Convert.ToString(cProduct.TotalPayment + 25);
                 wrapTextBlock.Text = Convert.ToString(cProduct.TotalPayment + 25 + 5);
+                GSTTextBlock.Text = Convert.ToString(cProduct.TotalPayment + 25 + 5 * 1.1m);
             }
             catch (FormatException)
             {
