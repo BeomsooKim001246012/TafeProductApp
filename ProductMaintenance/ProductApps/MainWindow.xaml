@@ -15,8 +15,10 @@
         <Button Name="clearButton" Content="C_lear" HorizontalAlignment="Left" Height="34" Margin="327,209,0,0" VerticalAlignment="Top" Width="122" Click="clearButton_Click"/>
         <Button Name="closeButton" Content="Cl_ose" HorizontalAlignment="Left" Height="34" Margin="327,264,0,0" VerticalAlignment="Top" Width="122" Click="closeButton_Click"/>
 
-        <TextBlock TextWrapping="Wrap" Text="Total Charge after adding the delivery charge ($25.00)" Margin="20,187,326,101"/>
+        <TextBlock TextWrapping="Wrap" Text="Total Charge after adding the delivery charge ($25.00)" Margin="20,187,333,101"/>
         <TextBlock x:Name="totalChargeTextBox" HorizontalAlignment="Left" Height="30" Margin="204,190,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="62" />
+        <TextBlock HorizontalAlignment="Left" Height="48" Margin="20,233,0,0" TextWrapping="Wrap" Text="Total Charge after adding the wrap charge ($5)" VerticalAlignment="Top" Width="150"/>
+        <TextBlock x:Name="wrapTextBlock" HorizontalAlignment="Left" Height="32" Margin="192,238,0,0" TextWrapping="Wrap" Text="TextBlock" VerticalAlignment="Top" Width="86"/>
 
 
 
